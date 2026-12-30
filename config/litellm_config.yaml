@@ -1,0 +1,11 @@
+model_list:
+  - model_name: qwen3.5:4b
+    litellm_params:
+      model: ollama/qwen3.5:4b
+      api_base: "http://ollama:11434"
+    fallbacks: ["zubr"]
+  - model_name: "zubr"
+    litellm_params:
+      model: "openai/zubr"
+      api_base: "https://api.zubriq.ai/v1"
+      api_key: "os.environ/ZUBR_API_KEY"
